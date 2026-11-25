@@ -2,6 +2,9 @@
 
 This is a custom integration for Home Assistant that interacts with the Nuki Web API. It allows you to view and control your Nuki Smart Locks and Openers directly from Home Assistant.
 
+[![Open Marketplace Repository on My Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=ArnyminerZ&repository=ha-nuki-web&category=integration)
+[![Add Integration to My Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=nuki_web)
+
 > [!IMPORTANT]
 > This integration is not affiliated with or endorsed by Nuki.
 > It is a completely independent project, backed up by the community, and based on official documentation and APIs.
@@ -24,10 +27,25 @@ This is a custom integration for Home Assistant that interacts with the Nuki Web
 
 ## Installation
 
-### Via HACS (Recommended)
+### Via the Marketplace (Recommended)
 
-1.  Ensure [HACS](https://hacs.xyz/) is installed in your Home Assistant instance.
-2.  Add this repository as a custom repository in HACS.
+Starting with Home Assistant **2026.11**, HACS is built into Home Assistant as the **Marketplace**.
+
+1.  Click the **Open Marketplace Repository on My Home Assistant** badge above, or add this repository manually:
+    *   Go to **Settings > Marketplace**.
+    *   Click the **3 dots** in the top right corner and select **Custom repositories**.
+    *   Enter the URL of this repository.
+    *   Select **Integration** as the Category.
+    *   Click **Add**.
+2.  Search for "Nuki Web" in the Marketplace and install it.
+3.  Restart Home Assistant.
+
+### Via HACS (Home Assistant before 2026.11)
+
+On versions previous to 2026.11 the Marketplace does not exist, so use [HACS](https://hacs.xyz/) (Home Assistant Community Store) instead.
+
+1.  Ensure HACS is installed in your Home Assistant instance.
+2.  Add this repository as a custom repository in HACS (or use the badge above).
     *   Go to **HACS > Integrations**.
     *   Click the **3 dots** in the top right corner and select **Custom repositories**.
     *   Enter the URL of this repository.
@@ -45,7 +63,7 @@ This is a custom integration for Home Assistant that interacts with the Nuki Web
 ## Configuration
 
 1.  Go to **Settings > Devices & Services**.
-2.  Click **+ ADD INTEGRATION**.
+2.  Click **+ ADD INTEGRATION** (or use the **Add Integration to My Home Assistant** badge above).
 3.  Search for "Nuki Web".
 4.  Enter your **Nuki Web API Token**.
     *   You can generate a token at [Nuki Web API](https://developer.nuki.io/). Make sure to enable the permissions listed in [Required API token scopes](#required-api-token-scopes).
