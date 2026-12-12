@@ -2,8 +2,10 @@
 
 This is a custom integration for Home Assistant that interacts with the Nuki Web API. It allows you to view and control your Nuki Smart Locks and Openers directly from Home Assistant.
 
+<!-- ha-marketplace:exclude-start -->
 [![Open Marketplace Repository on My Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=ArnyminerZ&repository=ha-nuki-web&category=integration)
 [![Add Integration to My Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=nuki_web)
+<!-- ha-marketplace:exclude-end -->
 
 > [!IMPORTANT]
 > This integration is not affiliated with or endorsed by Nuki.
@@ -25,6 +27,7 @@ This is a custom integration for Home Assistant that interacts with the Nuki Web
 *   **Config Flow**: Easy setup via the Home Assistant UI using your Nuki Web API Token.
 *   **Polling**: Automatically updates device status every 30 seconds.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Via the Marketplace (Recommended)
@@ -59,11 +62,12 @@ On versions previous to 2026.11 the Marketplace does not exist, so use [HACS](ht
 1.  Download the `custom_components/nuki_web` folder from this repository.
 2.  Copy the `nuki_web` folder into your Home Assistant's `custom_components` directory.
 3.  Restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
 1.  Go to **Settings > Devices & Services**.
-2.  Click **+ ADD INTEGRATION** (or use the **Add Integration to My Home Assistant** badge above).
+2.  Click **+ ADD INTEGRATION**.
 3.  Search for "Nuki Web".
 4.  Enter your **Nuki Web API Token**.
     *   You can generate a token at [Nuki Web API](https://developer.nuki.io/). Make sure to enable the permissions listed in [Required API token scopes](#required-api-token-scopes).
